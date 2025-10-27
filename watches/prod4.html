@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Watches</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="logo">Timeless Watches</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search..." />
+      <button>🔍</button>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Shop</a></li>
+        <li><a href="products.html#new">New Arrivals</a></li>
+        <li><a href="products.html#brands">Brands</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="product-container">
+    <div class="product-gallery">
+      <img id="main-image" src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQrm-jhqp-HmZp8g7gKzcoDCZ1LWQlOSb_DPPsyZS8Q2TgRg3B7072TUB1oYx67It1crtuIQLNQtbJqsSVaZBMDk3YKgMRe1EIqlTkcfj3Adq17WH423J5UCw"
+        alt="Luxury Watch" />
+      <div class="thumbnails">
+        <img onclick="changeImage('https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQrm-jhqp-HmZp8g7gKzcoDCZ1LWQlOSb_DPPsyZS8Q2TgRg3B7072TUB1oYx67It1crtuIQLNQtbJqsSVaZBMDk3YKgMRe1EIqlTkcfj3Adq17WH423J5UCw')"
+          src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQrm-jhqp-HmZp8g7gKzcoDCZ1LWQlOSb_DPPsyZS8Q2TgRg3B7072TUB1oYx67It1crtuIQLNQtbJqsSVaZBMDk3YKgMRe1EIqlTkcfj3Adq17WH423J5UCw" />
+        <img onclick="changeImage('https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSLy3TLTtKEucrAWN8TYFxhIyGEO-wnKuVynA8KEj4N3b14R95rJp6CIdYZnRw3GaSBZX1RUT_jVB0e9lNeZL1RC-k7N_YZVDKArTFr8-2_UdXBAHomYn-9')"
+          src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSLy3TLTtKEucrAWN8TYFxhIyGEO-wnKuVynA8KEj4N3b14R95rJp6CIdYZnRw3GaSBZX1RUT_jVB0e9lNeZL1RC-k7N_YZVDKArTFr8-2_UdXBAHomYn-9" />
+        <img onclick="changeImage('https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTtHO8t_r7fGSuUULoIYQQQQlmSx-xz8jKFjI-dO5PmI0PuWbn0_3tianOC4byQ_ZaOwVELhRHNX4t-hWAqwCYxopNI5rjZ80KgfZeEePoYuG2JBhXmdh4R')"
+          src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTtHO8t_r7fGSuUULoIYQQQQlmSx-xz8jKFjI-dO5PmI0PuWbn0_3tianOC4byQ_ZaOwVELhRHNX4t-hWAqwCYxopNI5rjZ80KgfZeEePoYuG2JBhXmdh4R" />
+      </div>
+    </div>
+    <div class="product-details">
+      <h1>Elegant Luxury Watch</h1>
+      <p class="brand">PRESTIGE TIME CO.</p>
+      <p class="price">
+        <span class="current-price">$499.99</span>
+        <span class="old-price">$799.99</span>
+        <span class="discount">38% OFF</span>
+      </p>
+      <p class="description">This luxurious timepiece combines elegance with precision craftsmanship. Perfect for formal
+        occasions or everyday wear.</p>
+      <div class="ratings">⭐⭐⭐⭐⭐<p>Rated 4.8/5 (256 reviews)</p>
+      </div>
+      <div class="quantity-selector">
+        <button onclick="decreaseQuantity()">-</button>
+        <input type="number" id="quantity" value="1" min="1" />
+        <button onclick="increaseQuantity()">+</button>
+      </div>
+      <button class="add-to-cart">Add to Bag</button>
+      <div class="promotion">
+        <h3>Limited-Time Offer!</h3>
+        <p>Get an additional 10% off your first purchase when you sign up for our newsletter.</p>
+        <button class="promo-btn">Sign Up Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ******************FOOTER************* -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Timeless Watches</h3>
+        <p>Premium timepieces crafted for elegance, precision, and durability. Discover watches that redefine
+          your style.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="products.html#brands">Brands</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to get exclusive offers and the latest collections.</p>
+        <form>
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" /></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733614.png" alt="YouTube" /></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Timeless Watches. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
